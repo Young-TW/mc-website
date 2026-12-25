@@ -134,7 +134,7 @@
           pnpmDeps = pkgs.fetchPnpmDeps {
             inherit (finalAttrs) pname version src;
             fetcherVersion = 3;
-            hash = "sha256-AsaV6PTaB4q7NtZC7IBwaGegpcuIdKmUguC9u7d0npM=";
+            hash = "sha256-9lknL06DRLrDfIhxpjWXqHo/5mwAccqOf8R4MNnpQ04=";
           };
 
           env.NEXT_TELEMETRY_DISABLED = "1";
